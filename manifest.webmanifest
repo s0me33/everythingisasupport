@@ -1,0 +1,16 @@
+{
+  "name": "Свет присутствия — зимний календарь",
+  "short_name": "Свет присутствия",
+  "description": "32 дня осознавания: от 7 декабря до 7 января",
+  "lang": "ru",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b2133",
+  "theme_color": "#0b2133",
+  "icons": [
+    {"src":"assets/icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"assets/icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
